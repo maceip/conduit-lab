@@ -1012,8 +1012,21 @@ body {
 
 .ch-wf-addrbar {
   display: grid;
-  grid-template-columns: 84px minmax(0, 1fr);
+  grid-template-columns: 64px minmax(0, 0.88fr) minmax(0, 1.32fr);
   min-height: 30px;
+}
+
+.ch-wf-addrbar .ch-tmap-cell {
+  white-space: nowrap;
+  gap: 4px;
+}
+
+.ch-wf-addrbar .ch-tmap-name {
+  font-size: 10.5px;
+}
+
+.ch-wf-addrbar .ch-tmap-meta {
+  font-size: 9.5px;
 }
 
 .ch-wf-viewport {
@@ -1077,14 +1090,21 @@ body {
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  padding: 4px 6px;
+  padding: 4px 5px;
   border-right: 1px solid var(--ch-border-subtle);
 }
 
 .ch-tmap-vurl {
   flex-direction: row;
   align-items: center;
-  padding: 4px 10px;
+  padding: 4px 6px;
+  border-right: 1px solid var(--ch-border-subtle);
+}
+
+.ch-tmap-webauthn {
+  flex-direction: row;
+  align-items: center;
+  padding: 4px 6px;
 }
 
 .ch-tmap-vjs {

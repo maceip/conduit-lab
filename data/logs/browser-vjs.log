@@ -1,9 +1,9 @@
 $ $VERUS_RELEASE/cargo-verus verify -p vjs --fwd-verus-args-to roots -- --triggers-mode silent --no-cheating --no-external-by-default --output-json --time-expanded
 # cwd: ~/conduit-lab/browser
-# exit: 0  seconds: 52.0
+# exit: 0  seconds: 105.23
 
     Checking vjs v0.1.0 (~/conduit-lab/browser/vjs)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 51.90s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 45s
 
 # from Verus --output-json --time-expanded
 {
@@ -4046,7 +4046,7 @@ $ $VERUS_RELEASE/cargo-verus verify -p vjs --fwd-verus-args-to roots -- --trigge
 
 $ cargo test -p vjs
 # cwd: ~/conduit-lab/browser
-# exit: 0  seconds: 9.58
+# exit: 0  seconds: 12.44
 
 
 running 0 tests
@@ -4068,7 +4068,7 @@ test test_realm_heap_quota_and_mark_sweep_gc_reclamation ... ok
 test test262_conformance_v8_differential_and_report ... ok
 test test_round2_audit_regressions ... ok
 
-test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.31s
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.32s
 
 
 running 0 tests
@@ -4111,7 +4111,7 @@ warning: unused variable: `perm`
     |
 511 | macro_rules! ptr_atomic_methods {
 ...
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 603 | ptr_atomic_methods!(PAtomicU64, AtomicU64, u64, "64");
@@ -4120,7 +4120,7 @@ warning: unused variable: `perm`
 help: `perm` is captured in macro and introduced a unused variable
    --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
     |
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 603 | ptr_atomic_methods!(PAtomicU64, AtomicU64, u64, "64");
@@ -4132,7 +4132,7 @@ warning: unused variable: `perm`
     |
 511 | macro_rules! ptr_atomic_methods {
 ...
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 605 | ptr_atomic_methods!(PAtomicU32, AtomicU32, u32, "32");
@@ -4141,7 +4141,7 @@ warning: unused variable: `perm`
 help: `perm` is captured in macro and introduced a unused variable
    --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
     |
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 605 | ptr_atomic_methods!(PAtomicU32, AtomicU32, u32, "32");
@@ -4152,7 +4152,7 @@ warning: unused variable: `perm`
     |
 511 | macro_rules! ptr_atomic_methods {
 ...
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 606 | ptr_atomic_methods!(PAtomicU16, AtomicU16, u16, "16");
@@ -4161,7 +4161,7 @@ warning: unused variable: `perm`
 help: `perm` is captured in macro and introduced a unused variable
    --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
     |
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 606 | ptr_atomic_methods!(PAtomicU16, AtomicU16, u16, "16");
@@ -4172,7 +4172,7 @@ warning: unused variable: `perm`
     |
 511 | macro_rules! ptr_atomic_methods {
 ...
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 607 | ptr_atomic_methods!(PAtomicU8, AtomicU8, u8, "8");
@@ -4181,7 +4181,7 @@ warning: unused variable: `perm`
 help: `perm` is captured in macro and introduced a unused variable
    --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
     |
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 607 | ptr_atomic_methods!(PAtomicU8, AtomicU8, u8, "8");
@@ -4192,7 +4192,7 @@ warning: unused variable: `perm`
     |
 511 | macro_rules! ptr_atomic_methods {
 ...
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 608 | ptr_atomic_methods!(PAtomicUsize, AtomicUsize, usize, "ptr");
@@ -4201,7 +4201,7 @@ warning: unused variable: `perm`
 help: `perm` is captured in macro and introduced a unused variable
    --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
     |
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 608 | ptr_atomic_methods!(PAtomicUsize, AtomicUsize, usize, "ptr");
@@ -4212,7 +4212,7 @@ warning: unused variable: `perm`
     |
 511 | macro_rules! ptr_atomic_methods {
 ...
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 611 | ptr_atomic_methods!(PAtomicI64, AtomicI64, i64, "64");
@@ -4221,7 +4221,7 @@ warning: unused variable: `perm`
 help: `perm` is captured in macro and introduced a unused variable
    --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
     |
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 611 | ptr_atomic_methods!(PAtomicI64, AtomicI64, i64, "64");
@@ -4232,7 +4232,7 @@ warning: unused variable: `perm`
     |
 511 | macro_rules! ptr_atomic_methods {
 ...
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 613 | ptr_atomic_methods!(PAtomicI32, AtomicI32, i32, "32");
@@ -4241,7 +4241,7 @@ warning: unused variable: `perm`
 help: `perm` is captured in macro and introduced a unused variable
    --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
     |
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 613 | ptr_atomic_methods!(PAtomicI32, AtomicI32, i32, "32");
@@ -4252,7 +4252,7 @@ warning: unused variable: `perm`
     |
 511 | macro_rules! ptr_atomic_methods {
 ...
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 614 | ptr_atomic_methods!(PAtomicI16, AtomicI16, i16, "16");
@@ -4261,7 +4261,7 @@ warning: unused variable: `perm`
 help: `perm` is captured in macro and introduced a unused variable
    --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
     |
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 614 | ptr_atomic_methods!(PAtomicI16, AtomicI16, i16, "16");
@@ -4272,7 +4272,7 @@ warning: unused variable: `perm`
     |
 511 | macro_rules! ptr_atomic_methods {
 ...
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 615 | ptr_atomic_methods!(PAtomicI8, AtomicI8, i8, "8");
@@ -4281,7 +4281,7 @@ warning: unused variable: `perm`
 help: `perm` is captured in macro and introduced a unused variable
    --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
     |
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 615 | ptr_atomic_methods!(PAtomicI8, AtomicI8, i8, "8");
@@ -4292,7 +4292,7 @@ warning: unused variable: `perm`
     |
 511 | macro_rules! ptr_atomic_methods {
 ...
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 616 | ptr_atomic_methods!(PAtomicIsize, AtomicIsize, isize, "ptr");
@@ -4301,7 +4301,7 @@ warning: unused variable: `perm`
 help: `perm` is captured in macro and introduced a unused variable
    --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
     |
-563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&PointsTo<$value_ty>>) -> (ret: $value_ty)
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
     |                                                   ^^^^
 ...
 616 | ptr_atomic_methods!(PAtomicIsize, AtomicIsize, isize, "ptr");
@@ -4384,6 +4384,22 @@ warning: negative impls are experimental
     = note: for more information, see issue #154045 <https://github.com/rust-lang/rust/issues/154045>
 
 warning: `vstd` (lib) generated 18 warnings (run `cargo fix --lib -p vstd` to apply 1 suggestion)
+   Compiling vjs_vm v0.1.0 (~/conduit-lab/browser/vjs-vm)
+warning: unexpected `cfg` condition name: `verus_keep_ghost`
+ --> vjs-builtins/src/date.rs:6:7
+  |
+6 | #[cfg(verus_keep_ghost)]
+  |       ^^^^^^^^^^^^^^^^
+  |
+  = help: expected names are: `docsrs`, `feature`, and `test` and 34 more
+  = help: consider using a Cargo feature instead
+  = help: or consider adding in `Cargo.toml` the `check-cfg` lint config for the lint:
+           [lints.rust]
+           unexpected_cfgs = { level = "warn", check-cfg = ['cfg(verus_keep_ghost)'] }
+  = help: or consider adding `println!("cargo::rustc-check-cfg=cfg(verus_keep_ghost)");` to the top of the `build.rs`
+  = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+  = note: `#[warn(unexpected_cfgs)]` on by default
+
 warning: unexpected `cfg` condition name: `verus_keep_ghost`
  --> url/src/ipv4.rs:8:7
   |
@@ -4438,27 +4454,10 @@ warning: unexpected `cfg` condition name: `verus_keep_ghost`
    = help: or consider adding `println!("cargo::rustc-check-cfg=cfg(verus_keep_ghost)");` to the top of the `build.rs`
    = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
 
-   Compiling vjs_vm v0.1.0 (~/conduit-lab/browser/vjs-vm)
-   Compiling vjs_builtins v0.1.0 (~/conduit-lab/browser/vjs-builtins)
    Compiling vjs v0.1.0 (~/conduit-lab/browser/vjs)
-warning: `vurl` (lib) generated 4 warnings
-warning: unexpected `cfg` condition name: `verus_keep_ghost`
- --> vjs-builtins/src/date.rs:6:7
-  |
-6 | #[cfg(verus_keep_ghost)]
-  |       ^^^^^^^^^^^^^^^^
-  |
-  = help: expected names are: `docsrs`, `feature`, and `test` and 34 more
-  = help: consider using a Cargo feature instead
-  = help: or consider adding in `Cargo.toml` the `check-cfg` lint config for the lint:
-           [lints.rust]
-           unexpected_cfgs = { level = "warn", check-cfg = ['cfg(verus_keep_ghost)'] }
-  = help: or consider adding `println!("cargo::rustc-check-cfg=cfg(verus_keep_ghost)");` to the top of the `build.rs`
-  = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
-  = note: `#[warn(unexpected_cfgs)]` on by default
-
 warning: `vjs_builtins` (lib) generated 1 warning
-    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.11s
+warning: `vurl` (lib) generated 4 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.66s
      Running unittests src/lib.rs (target/debug/build/vjs/fa4522a5d8d3d353/out/vjs-fa4522a5d8d3d353)
      Running tests/full_pipeline_j0_j7.rs (target/debug/build/vjs/87f9d2f61a39b2e4/out/full_pipeline_j0_j7-87f9d2f61a39b2e4)
      Running tests/test262_and_differential.rs (target/debug/build/vjs/a93d3f77d462f10f/out/test262_and_differential-a93d3f77d462f10f)

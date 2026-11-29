@@ -310,7 +310,7 @@ class RatchetTest(unittest.TestCase):
         self.assertEqual(self.forged_everywhere(lambda r: None), [])
         cases = [
             (lambda r: r["test262_suites"][0].update(passed=9999), "test262_suites row wpt"),
-            (lambda r: r["test262_suites"].pop(), "test262_suites has 16 rows"),
+            (lambda r: r["test262_suites"].pop(), "test262_suites has 17 rows"),
             (lambda r: r["j_steps"][3].update(test262_passed=1), "j_steps row"),
             (lambda r: r["j0_sections"][0].update(differential_cases=1), "j0_sections row"),
             (lambda r: r["vm_benchmarks"][0].update(speedup=99), "vm_benchmarks row"),

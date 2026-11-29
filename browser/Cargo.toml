@@ -12,6 +12,7 @@ members = [
     "vjs-gc",
     "vjs-vm",
     "vwasm",
+    "vwebauthn",
 ]
 
 [workspace.dependencies]

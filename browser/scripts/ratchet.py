@@ -174,6 +174,16 @@ CRATE_SPECS: list[CrateSpec] = [
         showcase_label="J7 · vwasm/binary.rs",
         report_rel="report.json",
     ),
+    CrateSpec(
+        name="vwebauthn",
+        rel_dir="vwebauthn",
+        step="Phase 1b",
+        scope="W3C WebAuthn L3 RP ID origin policy, clientDataJSON, CBOR/COSE & ceremonies",
+        theorem="RP ID suffix/eTLD isolation, BS==>BE, UV enforcement & signCount clone detection",
+        showcase_rel="src/ceremony.rs",
+        showcase_label="Phase 1b · vwebauthn/ceremony.rs",
+        report_rel="report.json",
+    ),
 ]
 
 # Counted as identifiers in Rust's token stream, wherever they appear (attribute, macro argument, `use`
@@ -696,6 +706,21 @@ def build_ledgers(
         }
     )
 
+    r_webauthn = reports["vwebauthn"]
+    test262_suites.append(
+        {
+            "suite": (
+                f"w3c/webauthn + NIST SHA-256 + RFC 8949 CBOR/COSE "
+                f"({len(r_webauthn['suites'])} security suites)"
+            ),
+            "crate": "vwebauthn",
+            "step": "Phase 1b",
+            "passed": r_webauthn["conformance_passed"],
+            "total": r_webauthn["conformance_total"],
+            "differential_cases": r_webauthn["differential_oracle"]["cases_total"],
+        }
+    )
+
     # 4. vjs J0-J7 Steps ledger (`J0`, `J1`, `J2`, `J3`, `J4`, `J4b`, `J5`, `J6`, `J7`)
     def step_status(crate_names: list[str]) -> str:
         for cn in crate_names:
@@ -1057,7 +1082,7 @@ def measure() -> None:
     if st_code != 0 or ck_code != 0:
         raise RuntimeError(f"esmeta_to_verus.py failed (self-test={st_code}, check={ck_code})")
 
-    # 2. Verify and test all 11 crates from scratch
+    # 2. Verify and test all 12 crates from scratch
     reports: dict[str, dict] = {}
     proof_showcase: list[dict] = []
     vurl_test_stdout = ""

@@ -173,7 +173,7 @@ test("unified hero renders turboprop + diagonal maglev viaduct behind translucen
     const crates = document.querySelector('[data-testid="crates-table"]').getBoundingClientRect();
     const honesty = document.querySelector('[data-testid="honesty-card"]').getBoundingClientRect();
     const vjs = document.querySelector('[data-testid="treemap-cell-vjs"]').getBoundingClientRect();
-    const others = ["webidl", "vwasm", "vurl", "kernel", "html_css", "net", "dawn", "sandbox"].map((id) =>
+    const others = ["webidl", "vwasm", "webauthn", "vurl", "kernel", "html_css", "net", "dawn", "sandbox"].map((id) =>
       document.querySelector(`[data-testid="treemap-cell-${id}"]`).getBoundingClientRect()
     );
     return {
@@ -380,6 +380,10 @@ test("dedicated workbench.html: 4-state Verus workbench, fix-typo action, and li
   await page.getByTestId("proof-crate-vjs_vm").click();
   await expect(page.getByTestId("live-proof-file")).toHaveText("browser/vjs-vm/src/compiler_proof.rs");
   await expect(page.getByTestId("live-proof-source")).toContainText("CompCert");
+
+  await page.getByTestId("proof-crate-vwebauthn").click();
+  await expect(page.getByTestId("live-proof-file")).toHaveText("browser/vwebauthn/src/ceremony.rs");
+  await expect(page.getByTestId("live-proof-source")).toContainText("theorem_backup_state_requires_eligibility");
 
   // Direct ?crate= deep-link opens workbench directly on that crate's live Verus proof
   await page.goto("/workbench.html?crate=vjs_object");
@@ -594,6 +598,8 @@ test("provenance footer and staged local assets resolve with HTTP 200", async ({
     "assets/fonts/jetbrains-mono-latin.woff2",
     "data/examples/browser-vjs_vm-compiler_proof.rs",
     "data/logs/browser-vjs_vm.log",
+    "data/examples/browser-vwebauthn-ceremony.rs",
+    "data/logs/browser-vwebauthn.log",
   ]) {
     expect((await request.get(`/${h}`)).status(), h).toBe(200);
   }
@@ -626,7 +632,7 @@ test("hero synchronized browser flowchart and browser wireframe treemap mirror c
   await expect(flowchart).toBeVisible();
   await expect(treemap).toBeVisible();
 
-  const expectedIds = ["net", "vurl", "kernel", "html_css", "vjs", "webidl", "vwasm", "dawn", "sandbox"];
+  const expectedIds = ["net", "vurl", "webauthn", "kernel", "html_css", "vjs", "webidl", "vwasm", "dawn", "sandbox"];
   for (const id of expectedIds) {
     await expect(page.getByTestId(`flowchart-node-${id}`)).toBeVisible();
     await expect(page.getByTestId(`treemap-cell-${id}`)).toBeVisible();
@@ -635,6 +641,8 @@ test("hero synchronized browser flowchart and browser wireframe treemap mirror c
   // Color-coordinated ownership classes match verified vs in-progress vs delegated
   await expect(page.getByTestId("flowchart-node-vjs")).toHaveAttribute("data-tone", "proved");
   await expect(page.getByTestId("treemap-cell-vjs")).toHaveAttribute("data-tone", "proved");
+  await expect(page.getByTestId("flowchart-node-webauthn")).toHaveAttribute("data-tone", "proved");
+  await expect(page.getByTestId("treemap-cell-webauthn")).toHaveAttribute("data-tone", "proved");
   await expect(page.getByTestId("flowchart-node-kernel")).toHaveAttribute("data-tone", "implementing");
   await expect(page.getByTestId("treemap-cell-kernel")).toHaveAttribute("data-tone", "implementing");
   await expect(page.getByTestId("flowchart-node-dawn")).toHaveAttribute("data-tone", "delegated");
@@ -662,6 +670,15 @@ test("hero synchronized browser flowchart and browser wireframe treemap mirror c
   await expect(page.getByTestId("crate-proof-row")).toBeVisible();
   await expect(page.getByTestId("inline-proof-file")).toHaveText("browser/url/src/ipv6.rs");
   await expect(page.getByTestId("inline-proof-source")).toContainText("lemma_set_view");
+
+  // Click webauthn in right treemap -> synchronizes flowchart & opens live vwebauthn ceremony proof
+  const webauthnCrate = ratchet.crates.find((c) => c.name === "vwebauthn");
+  await page.getByTestId("treemap-cell-webauthn").click();
+  await expect(page.getByTestId("flowchart-node-webauthn")).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByTestId("flowchart-node-webauthn")).toHaveAttribute("data-active", "true");
+  await expect(inspector).toContainText(`${webauthnCrate.verified.toLocaleString("en-US")} proof queries`);
+  await expect(page.getByTestId("inline-proof-file")).toHaveText("browser/vwebauthn/src/ceremony.rs");
+  await expect(page.getByTestId("inline-proof-source")).toContainText("theorem_backup_state_requires_eligibility");
 
   // Clicking a row directly in crates-table switches the inline Verus proof to that row's proof and supports full-file toggle
   await page.getByTestId("crate-row-vjs_object").click();

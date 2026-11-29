@@ -124,9 +124,10 @@ const SectionStatus: React.FC<{
         <div className="ch-prose-col">
           <h2 className="ch-section-title">Browser Engine Components</h2>
           <p className="ch-prose-text">
-            Eleven Rust crates implement URL parsing, JavaScript execution, Web IDL bindings,
-            WebAssembly 1.0, and HTML/CSS core—compiled under <code>#![forbid(unsafe_code)]</code>{' '}
-            and checked with Verus <code>--no-cheating</code> on every CI run.
+            Twelve Rust crates implement URL parsing, W3C WebAuthn passkey ceremonies, JavaScript
+            execution, Web IDL bindings, WebAssembly 1.0, and HTML/CSS core—compiled under{' '}
+            <code>#![forbid(unsafe_code)]</code> and checked with Verus <code>--no-cheating</code>{' '}
+            on every CI run.
           </p>
         </div>
 
@@ -134,8 +135,8 @@ const SectionStatus: React.FC<{
           <div className="ch-scope-note" data-testid="honesty-card">
             <h3 className="ch-subhead">Evolving Verification Process Components</h3>
             <p className="ch-prose-text">
-              URL parsing, ECMAScript, Web IDL capabilities, and WebAssembly 1.0 verify end-to-end
-              today
+              URL parsing, W3C WebAuthn ceremonies, ECMAScript, Web IDL capabilities, and
+              WebAssembly 1.0 verify end-to-end today
               {totals
                 ? ` (${totals.verified.toLocaleString('en-US')} queries, ${totalTrusted} trusted items)`
                 : ''}

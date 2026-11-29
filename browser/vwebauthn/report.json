@@ -1,0 +1,35 @@
+{
+  "conformance_failed": 0,
+  "conformance_passed": 72,
+  "conformance_total": 72,
+  "crate": "vwebauthn",
+  "differential_oracle": {
+    "cases_passed": 1223,
+    "cases_total": 1223,
+    "engine": "Node.js v24.15.0"
+  },
+  "spec_source": "w3c/webauthn@e6a871b23fb5ed6fdbf7cb0e6cb64db15c2b9e38",
+  "step": "Phase 1b",
+  "suites": [
+    {
+      "name": "NIST FIPS 180-4 SHA-256 vectors (incl. 1M-byte multi-block)",
+      "passed": 7,
+      "total": 7
+    },
+    {
+      "name": "RFC 4648 §5 unpadded Base64url roundtrip & non-malleability",
+      "passed": 26,
+      "total": 26
+    },
+    {
+      "name": "W3C WebAuthn §5.1.3 RP ID origin & public-suffix isolation",
+      "passed": 20,
+      "total": 20
+    },
+    {
+      "name": "W3C WebAuthn §5.8.1 / §6.1 clientDataJSON, CBOR & COSE security checks",
+      "passed": 19,
+      "total": 19
+    }
+  ]
+}

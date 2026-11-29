@@ -1,0 +1,974 @@
+$ $VERUS_RELEASE/cargo-verus verify -p vwebauthn --fwd-verus-args-to roots -- --triggers-mode silent --no-cheating --no-external-by-default --output-json --time-expanded
+# cwd: ~/conduit-lab/browser
+# exit: 0  seconds: 8.72
+
+    Checking vwebauthn v0.1.0 (~/conduit-lab/browser/vwebauthn)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 8.45s
+
+# from Verus --output-json --time-expanded
+{
+ "verus": {
+  "profile": "release",
+  "version": "0.2026.11.19.0dab219",
+  "platform": {
+   "os": "macos",
+   "arch": "aarch64"
+  },
+  "toolchain": "1.100.0-aarch64-apple-darwin",
+  "commit": "0dab219272ac2353320bd177ebb3929453b90a9e"
+ },
+ "verification-results": {
+  "encountered-error": false,
+  "encountered-vir-error": false,
+  "success": true,
+  "verified": 156,
+  "errors": 0,
+  "is-verifying-entire-crate": true
+ },
+ "functions": [
+  {
+   "function": "vwebauthn::base64url::Base64UrlError::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::MAX_BASE64URL_INPUT",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::b64url_decode_char",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::b64url_encode_sextet",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::decode_base64url",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::encode_base64url",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::lemma_char_canonical",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::lemma_decode_prepend_quad",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::lemma_decode_shift_offset",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::lemma_encode_decode_roundtrip_from",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::lemma_quantum_1_bits",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::lemma_quantum_2_bits",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::lemma_quantum_3_bits",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::lemma_sextet_roundtrip",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::spec_decode_base64url_from",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::spec_encode_base64url_from",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::base64url::theorem_base64url_encode_decode_roundtrip",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::CborError::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::CoseAlg::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::CosePublicKey::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::alg_allowed",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::alg_allowed_at",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::cose_alg_eq",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::decode_cbor_bstr",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::decode_cbor_head",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::decode_cbor_int",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::decode_cose_public_key",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::is_all_zero_32",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::lemma_cbor_bstr_prefix_secure",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::lemma_cbor_head_prefix_secure",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::lemma_cbor_head_progress",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::lemma_cose_entries_bounds",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::parse_cose_entries_exec",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::spec_alg_allowed_from",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::spec_parse_cose_entries",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::theorem_alg_confusion_rejected",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::cbor::vec32_to_array",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::AttestedCredentialData::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::AuthDataFlags::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::AuthenticatorData::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::CeremonyError::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::FLAG_AT",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::FLAG_BE",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::FLAG_BS",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::FLAG_ED",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::FLAG_UP",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::FLAG_UV",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::SignatureVerdict::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::StoredCredentialRecord::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::UserVerificationRequirement::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::build_verification_data",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::bytes_eq",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::clone_vec_u8",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::decode_flags",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::parse_authenticator_data",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::theorem_backup_state_requires_eligibility",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::theorem_cloned_authenticator_rejected",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::theorem_phished_origin_or_rpid_rejected",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::theorem_uv_required_blocks_unverified_assertion",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::verify_authentication",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::ceremony::verify_registration",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::CeremonyKind::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::ClientDataError::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::CollectedClientData::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::ceremony_kind_eq",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::is_json_ws",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::lemma_parse_json_string_body_progress",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::lemma_parse_one_member_progress",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::lemma_skip_ws_bounds",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::parse_client_data_json",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::parse_json_bool",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::parse_json_string",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::parse_members_exec",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::parse_one_member_exec",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::skip_ws",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::slice_eq_lit",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::spec_parse_json_string_body",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::spec_parse_members",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::spec_skip_ws",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::theorem_ceremony_rejects_wrong_type_challenge_or_origin",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::client_data::verify_client_data",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::OriginScheme::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::RpIdError::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::WebOrigin::clone",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::is_label_char",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::is_localhost",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::is_registrable_domain_suffix",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::label_count",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::lemma_count_dots_split",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::lemma_count_dots_strict_before_dot",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::lemma_count_dots_subrange_eq",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::spec_count_dots",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::spec_valid_domain_inner",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::theorem_cross_site_rpid_disjoint",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::theorem_dot_boundary_blocks_suffix_spoofing",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::theorem_insecure_origin_always_rejected",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::theorem_public_suffix_rpid_rejected",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::valid_domain_syntax",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::rpid::validate_rp_id",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::MAX_SHA256_INPUT_LEN",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::SHA256_IV",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::SHA256_K",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::add32",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::be_u32",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::big_sigma0",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::big_sigma1",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::ch32",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::compress_block",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::digests_equal",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::lemma_compress_blocks_len",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::lemma_expand_schedule_len",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::lemma_pad_message_multiple_of_64",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::lemma_rounds_len",
+   "mode": "proof",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::maj32",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::rotr32",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::sha256",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::small_sigma0",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::small_sigma1",
+   "mode": "exec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::spec_compress_blocks",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::spec_expand_schedule",
+   "mode": "spec",
+   "success": true
+  },
+  {
+   "function": "vwebauthn::sha256::spec_rounds",
+   "mode": "spec",
+   "success": true
+  }
+ ]
+}
+
+$ cargo test -p vwebauthn
+# cwd: ~/conduit-lab/browser
+# exit: 0  seconds: 1.54
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 5 tests
+test w3c_webauthn_client_data_cbor_and_cose_security ... ok
+test w3c_webauthn_rpid_origin_and_public_suffix_isolation ... ok
+test rfc4648_base64url_roundtrip_and_canonical_bits ... ok
+test nist_fips_180_4_sha256_vectors ... ok
+test end_to_end_w3c_webauthn_and_node_webcrypto_differential_report ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+warning: negative impls are experimental
+   --> ~/workspaces/verus-stack/verus/source/builtin/src/lib.rs:976:6
+    |
+976 | impl !Copy for NoCopy {}
+    |      ^
+    |
+    = note: see issue #68318 <https://github.com/rust-lang/rust/issues/68318> for more information
+    = warning: unstable syntax can change at any point in the future, causing a hard error!
+    = note: for more information, see issue #154045 <https://github.com/rust-lang/rust/issues/154045>
+
+warning: negative impls are experimental
+   --> ~/workspaces/verus-stack/verus/source/builtin/src/lib.rs:982:6
+    |
+982 | impl !Sync for NoSyncSend {}
+    |      ^
+    |
+    = note: see issue #68318 <https://github.com/rust-lang/rust/issues/68318> for more information
+    = warning: unstable syntax can change at any point in the future, causing a hard error!
+    = note: for more information, see issue #154045 <https://github.com/rust-lang/rust/issues/154045>
+
+warning: negative impls are experimental
+   --> ~/workspaces/verus-stack/verus/source/builtin/src/lib.rs:984:6
+    |
+984 | impl !Send for NoSyncSend {}
+    |      ^
+    |
+    = note: see issue #68318 <https://github.com/rust-lang/rust/issues/68318> for more information
+    = warning: unstable syntax can change at any point in the future, causing a hard error!
+    = note: for more information, see issue #154045 <https://github.com/rust-lang/rust/issues/154045>
+
+warning: `verus_builtin` (lib) generated 3 warnings
+warning: unused variable: `perm`
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+511 | macro_rules! ptr_atomic_methods {
+...
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+603 | ptr_atomic_methods!(PAtomicU64, AtomicU64, u64, "64");
+    | ----------------------------------------------------- in this macro invocation
+    |
+help: `perm` is captured in macro and introduced a unused variable
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+603 | ptr_atomic_methods!(PAtomicU64, AtomicU64, u64, "64");
+    | ----------------------------------------------------- in this macro invocation
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `perm`
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+511 | macro_rules! ptr_atomic_methods {
+...
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+605 | ptr_atomic_methods!(PAtomicU32, AtomicU32, u32, "32");
+    | ----------------------------------------------------- in this macro invocation
+    |
+help: `perm` is captured in macro and introduced a unused variable
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+605 | ptr_atomic_methods!(PAtomicU32, AtomicU32, u32, "32");
+    | ----------------------------------------------------- in this macro invocation
+
+warning: unused variable: `perm`
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+511 | macro_rules! ptr_atomic_methods {
+...
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+606 | ptr_atomic_methods!(PAtomicU16, AtomicU16, u16, "16");
+    | ----------------------------------------------------- in this macro invocation
+    |
+help: `perm` is captured in macro and introduced a unused variable
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+606 | ptr_atomic_methods!(PAtomicU16, AtomicU16, u16, "16");
+    | ----------------------------------------------------- in this macro invocation
+
+warning: unused variable: `perm`
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+511 | macro_rules! ptr_atomic_methods {
+...
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+607 | ptr_atomic_methods!(PAtomicU8, AtomicU8, u8, "8");
+    | ------------------------------------------------- in this macro invocation
+    |
+help: `perm` is captured in macro and introduced a unused variable
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+607 | ptr_atomic_methods!(PAtomicU8, AtomicU8, u8, "8");
+    | ------------------------------------------------- in this macro invocation
+
+warning: unused variable: `perm`
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+511 | macro_rules! ptr_atomic_methods {
+...
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+608 | ptr_atomic_methods!(PAtomicUsize, AtomicUsize, usize, "ptr");
+    | ------------------------------------------------------------ in this macro invocation
+    |
+help: `perm` is captured in macro and introduced a unused variable
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+608 | ptr_atomic_methods!(PAtomicUsize, AtomicUsize, usize, "ptr");
+    | ------------------------------------------------------------ in this macro invocation
+
+warning: unused variable: `perm`
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+511 | macro_rules! ptr_atomic_methods {
+...
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+611 | ptr_atomic_methods!(PAtomicI64, AtomicI64, i64, "64");
+    | ----------------------------------------------------- in this macro invocation
+    |
+help: `perm` is captured in macro and introduced a unused variable
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+611 | ptr_atomic_methods!(PAtomicI64, AtomicI64, i64, "64");
+    | ----------------------------------------------------- in this macro invocation
+
+warning: unused variable: `perm`
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+511 | macro_rules! ptr_atomic_methods {
+...
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+613 | ptr_atomic_methods!(PAtomicI32, AtomicI32, i32, "32");
+    | ----------------------------------------------------- in this macro invocation
+    |
+help: `perm` is captured in macro and introduced a unused variable
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+613 | ptr_atomic_methods!(PAtomicI32, AtomicI32, i32, "32");
+    | ----------------------------------------------------- in this macro invocation
+
+warning: unused variable: `perm`
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+511 | macro_rules! ptr_atomic_methods {
+...
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+614 | ptr_atomic_methods!(PAtomicI16, AtomicI16, i16, "16");
+    | ----------------------------------------------------- in this macro invocation
+    |
+help: `perm` is captured in macro and introduced a unused variable
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+614 | ptr_atomic_methods!(PAtomicI16, AtomicI16, i16, "16");
+    | ----------------------------------------------------- in this macro invocation
+
+warning: unused variable: `perm`
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+511 | macro_rules! ptr_atomic_methods {
+...
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+615 | ptr_atomic_methods!(PAtomicI8, AtomicI8, i8, "8");
+    | ------------------------------------------------- in this macro invocation
+    |
+help: `perm` is captured in macro and introduced a unused variable
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+615 | ptr_atomic_methods!(PAtomicI8, AtomicI8, i8, "8");
+    | ------------------------------------------------- in this macro invocation
+
+warning: unused variable: `perm`
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+511 | macro_rules! ptr_atomic_methods {
+...
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+616 | ptr_atomic_methods!(PAtomicIsize, AtomicIsize, isize, "ptr");
+    | ------------------------------------------------------------ in this macro invocation
+    |
+help: `perm` is captured in macro and introduced a unused variable
+   --> ~/workspaces/verus-stack/verus/source/vstd/atomic.rs:563:51
+    |
+563 |         pub fn from_ptr_load(ptr: *mut $value_ty, perm: Tracked<&Points...
+    |                                                   ^^^^
+...
+616 | ptr_atomic_methods!(PAtomicIsize, AtomicIsize, isize, "ptr");
+    | ------------------------------------------------------------ in this macro invocation
+
+warning: unused variable: `out`
+   --> ~/workspaces/verus-stack/verus/source/vstd/hash_map.rs:535:13
+    |
+535 |         let out = self.m.m.remove(k);
+    |             ^^^ help: if this is intentional, prefix it with an underscore: `_out`
+
+warning: negative impls are experimental
+   --> ~/workspaces/verus-stack/verus/source/vstd/invariant.rs:171:18
+    |
+171 | impl<K, V, Pred> !Sync for LocalInvariant<K, V, Pred> {}
+    |                  ^
+    |
+    = note: see issue #68318 <https://github.com/rust-lang/rust/issues/68318> for more information
+    = warning: unstable syntax can change at any point in the future, causing a hard error!
+    = note: for more information, see issue #154045 <https://github.com/rust-lang/rust/issues/154045>
+
+warning: negative impls are experimental
+  --> ~/workspaces/verus-stack/verus/source/vstd/resource/pcm.rs:58:14
+   |
+58 | impl<P: PCM> !Copy for Resource<P> {
+   |              ^
+   |
+   = note: see issue #68318 <https://github.com/rust-lang/rust/issues/68318> for more information
+   = warning: unstable syntax can change at any point in the future, causing a hard error!
+   = note: for more information, see issue #154045 <https://github.com/rust-lang/rust/issues/154045>
+
+warning: negative impls are experimental
+  --> ~/workspaces/verus-stack/verus/source/vstd/resource/storage_protocol.rs:39:15
+   |
+39 | impl<K, V, P> !Copy for StorageResource<K, V, P> {
+   |               ^
+   |
+   = note: see issue #68318 <https://github.com/rust-lang/rust/issues/68318> for more information
+   = warning: unstable syntax can change at any point in the future, causing a hard error!
+   = note: for more information, see issue #154045 <https://github.com/rust-lang/rust/issues/154045>
+
+warning: negative impls are experimental
+  --> ~/workspaces/verus-stack/verus/source/vstd/resource/trusted/protocol.rs:43:15
+   |
+43 | impl<K, V, P> !Copy for StorageResource<K, V, P> {
+   |               ^
+   |
+   = note: see issue #68318 <https://github.com/rust-lang/rust/issues/68318> for more information
+   = warning: unstable syntax can change at any point in the future, causing a hard error!
+   = note: for more information, see issue #154045 <https://github.com/rust-lang/rust/issues/154045>
+
+warning: negative impls are experimental
+  --> ~/workspaces/verus-stack/verus/source/vstd/resource/trusted/ra.rs:56:13
+   |
+56 | impl<P: RA> !Copy for Resource<P> {
+   |             ^
+   |
+   = note: see issue #68318 <https://github.com/rust-lang/rust/issues/68318> for more information
+   = warning: unstable syntax can change at any point in the future, causing a hard error!
+   = note: for more information, see issue #154045 <https://github.com/rust-lang/rust/issues/154045>
+
+warning: negative impls are experimental
+   --> ~/workspaces/verus-stack/verus/source/vstd/thread.rs:153:6
+    |
+153 | impl !Sync for IsThread {
+    |      ^
+    |
+    = note: see issue #68318 <https://github.com/rust-lang/rust/issues/68318> for more information
+    = warning: unstable syntax can change at any point in the future, causing a hard error!
+    = note: for more information, see issue #154045 <https://github.com/rust-lang/rust/issues/154045>
+
+warning: negative impls are experimental
+   --> ~/workspaces/verus-stack/verus/source/vstd/thread.rs:158:6
+    |
+158 | impl !Send for IsThread {
+    |      ^
+    |
+    = note: see issue #68318 <https://github.com/rust-lang/rust/issues/68318> for more information
+    = warning: unstable syntax can change at any point in the future, causing a hard error!
+    = note: for more information, see issue #154045 <https://github.com/rust-lang/rust/issues/154045>
+
+warning: `vstd` (lib) generated 18 warnings (run `cargo fix --lib -p vstd` to apply 1 suggestion)
+   Compiling vwebauthn v0.1.0 (~/conduit-lab/browser/vwebauthn)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.83s
+     Running unittests src/lib.rs (target/debug/build/vwebauthn/e2c8c5f9168785bd/out/vwebauthn-e2c8c5f9168785bd)
+     Running tests/w3c_and_node_differential.rs (target/debug/build/vwebauthn/8388cf6b938fc908/out/w3c_and_node_differential-8388cf6b938fc908)
+   Doc-tests vwebauthn

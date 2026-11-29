@@ -374,8 +374,8 @@ export const ArchitectureDiagram: React.FC = () => (
     <div className="ch-arch-row">
       <dt>Verified security kernel</dt>
       <dd>
-        <code>vurl</code> boundary parsers, SOP/CSP/CORS origin policy, and capability handle table
-        (Verus).
+        <code>vurl</code> boundary parsers, <code>vwebauthn</code> passkey &amp; RP ID ceremonies,
+        SOP/CSP/CORS origin policy, and capability handle table (Verus).
       </dd>
     </div>
     <div className="ch-arch-row">

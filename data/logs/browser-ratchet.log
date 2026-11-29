@@ -1,13 +1,13 @@
 $ python3 ~/conduit-lab/browser/scripts/ratchet.py
 # cwd: ~/conduit-lab/browser
-# exit: 0  seconds: 148.73
+# exit: 0  seconds: 305.88
 
 {
-  "generated_at": "2026-11-22T09:38:58+00:00",
+  "generated_at": "2026-11-29T18:18:13+00:00",
   "verus": "0.2026.11.19.0dab219",
   "totals": {
-    "crates": 11,
-    "verified": 4102,
+    "crates": 12,
+    "verified": 4258,
     "errors": 0,
     "trusted": {
       "assume": 0,
@@ -22,15 +22,15 @@ $ python3 ~/conduit-lab/browser/scripts/ratchet.py
       "unsafe": 0
     },
     "functions_by_mode": {
-      "exec": 1760,
-      "proof": 644,
-      "spec": 503
+      "exec": 1826,
+      "proof": 677,
+      "spec": 525
     },
     "vacuous_requires": 0,
-    "source_lines": 121040,
-    "tests_passed": 80,
+    "source_lines": 125740,
+    "tests_passed": 85,
     "tests_failed": 0,
-    "verify_seconds": 122.24,
-    "test_seconds": 24.98
+    "verify_seconds": 266.58,
+    "test_seconds": 36.63
   }
 }

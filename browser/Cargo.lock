@@ -525,6 +525,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "vwebauthn"
+version = "0.1.0"
+dependencies = [
+ "serde_json",
+ "vstd",
+]
+
+[[package]]
 name = "wasm-encoder"
 version = "0.220.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"

@@ -40,6 +40,16 @@ export const BROWSER_SUBSYSTEMS: BrowserSubsystem[] = [
     boundary: 'Formally verified in Rust + Verus',
   },
   {
+    id: 'webauthn',
+    label: 'webauthn',
+    title: 'W3C WebAuthn Passkeys',
+    ownership: 'verified',
+    crates: ['vwebauthn'],
+    row: 'ingress',
+    role: 'RP ID registrable-domain isolation, clientDataJSON, deterministic CBOR/COSE, and signCount clone detection.',
+    boundary: 'Formally verified in Rust + Verus',
+  },
+  {
     id: 'kernel',
     label: 'kernel',
     title: 'Security Kernel & Policy',
@@ -180,6 +190,7 @@ function resolveLiveState(sub: BrowserSubsystem, ratchet: Ratchet | null): LiveS
 
 export const SUBSYSTEM_PRIMARY_CRATE: Record<string, string> = {
   vurl: 'vurl',
+  webauthn: 'vwebauthn',
   vjs: 'vjs',
   webidl: 'vjs_webidl',
   vwasm: 'vwasm',
@@ -373,6 +384,7 @@ export const BrowserPipelinePanel: React.FC<{
 const COMPACT_STACK_ORDER = [
   'webidl',
   'vwasm',
+  'webauthn',
   'vurl',
   'kernel',
   'html_css',
@@ -479,6 +491,7 @@ export const BrowserAnatomyTreemap: React.FC<{
             <div className="ch-wf-addrbar">
               {renderMapCell('net', 'ch-tmap-net', true)}
               {renderMapCell('vurl', 'ch-tmap-vurl')}
+              {renderMapCell('webauthn', 'ch-tmap-webauthn')}
             </div>
           </div>
 

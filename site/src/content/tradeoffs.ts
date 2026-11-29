@@ -15,7 +15,7 @@ export const TRADEOFFS: Tradeoff[] = [
     residual: 'Bytecode VM speedups are measured on microbenchmarks so far; full real-site latency budgets remain to be measured after DOM wiring.',
   },
   {
-    decision: 'Safe Rust (#![forbid(unsafe_code)]) with an index-based arena heap across all 11 crates.',
+    decision: 'Safe Rust (#![forbid(unsafe_code)]) with an index-based arena heap across all 12 crates.',
     givenUp: 'Zero-overhead raw pointers, direct C FFI shortcuts, and unchecked memory tricks.',
     gained: 'Use-after-free and out-of-bounds memory corruption are ruled out by Rust’s type system before Z3 checks a single invariant.',
     residual: 'Logical type confusion remains expressible unless ECMA-262 §6.1.7.3 object invariants hold across every exotic object—requiring strict coverage as built-ins expand.',

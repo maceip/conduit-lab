@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-22T09:38:38+00:00",
+  "generated_at": "2026-11-29T18:17:41+00:00",
   "generator": "scripts/collect_stats.py",
   "host": {
     "machine": "arm64",
@@ -50,7 +50,7 @@
       "exit_code": 0,
       "verified": 2354,
       "errors": 0,
-      "seconds": 12.46,
+      "seconds": 23.44,
       "log": "data/logs/vstd.log"
     },
     "examples": [
@@ -60,7 +60,7 @@
         "exit_code": 0,
         "verified": 9,
         "errors": 0,
-        "seconds": 0.56,
+        "seconds": 0.86,
         "log": "data/logs/example-vectors.rs.log"
       }
     ]
@@ -73,7 +73,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 32,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-Arithmetic.log"
       },
       {
@@ -112,7 +112,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 22,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-Unicode.log"
       },
       {
@@ -121,7 +121,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 26,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-VerifiedBitmasks.log"
       },
       {
@@ -136,7 +136,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-base58.log"
       },
       {
@@ -145,7 +145,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.19,
         "log": "data/logs/lean-cachetools.log"
       },
       {
@@ -154,7 +154,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.18,
         "log": "data/logs/lean-croniter.log"
       },
       {
@@ -163,7 +163,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 14,
-        "seconds": 0.15,
+        "seconds": 0.19,
         "log": "data/logs/lean-deposit_sc.log"
       },
       {
@@ -172,7 +172,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.2,
         "log": "data/logs/lean-difflib.log"
       },
       {
@@ -181,7 +181,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.19,
         "log": "data/logs/lean-dijkstar.log"
       },
       {
@@ -196,7 +196,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 10,
-        "seconds": 0.15,
+        "seconds": 0.19,
         "log": "data/logs/lean-galoistools.log"
       },
       {
@@ -205,7 +205,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 10,
-        "seconds": 0.15,
+        "seconds": 0.18,
         "log": "data/logs/lean-greenery.log"
       },
       {
@@ -214,7 +214,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-intervaltree.log"
       },
       {
@@ -223,7 +223,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-ipaddress.log"
       },
       {
@@ -232,7 +232,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 10,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-jsonpatch.log"
       },
       {
@@ -241,7 +241,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 41,
-        "seconds": 0.16,
+        "seconds": 0.17,
         "log": "data/logs/lean-linked_list.log"
       },
       {
@@ -250,7 +250,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-munkres.log"
       },
       {
@@ -259,7 +259,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.16,
         "log": "data/logs/lean-netaddr.log"
       },
       {
@@ -268,7 +268,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 10,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-networkx.log"
       },
       {
@@ -277,7 +277,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-ntheory.log"
       },
       {
@@ -286,7 +286,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-packaging_version.log"
       },
       {
@@ -295,7 +295,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 12,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-piggybank.log"
       },
       {
@@ -304,7 +304,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.19,
         "log": "data/logs/lean-portion.log"
       },
       {
@@ -313,7 +313,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.18,
         "log": "data/logs/lean-primefac.log"
       },
       {
@@ -322,7 +322,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 7,
-        "seconds": 0.15,
+        "seconds": 0.19,
         "log": "data/logs/lean-primepy.log"
       },
       {
@@ -331,7 +331,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.18,
         "log": "data/logs/lean-prolepticgregorian.log"
       },
       {
@@ -340,7 +340,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-pyradix.log"
       },
       {
@@ -349,7 +349,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-pythonconstraint.log"
       },
       {
@@ -358,7 +358,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-reedsolo.log"
       },
       {
@@ -367,7 +367,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 10,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-rsa.log"
       },
       {
@@ -376,7 +376,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-semver.log"
       },
       {
@@ -385,7 +385,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 13,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-sortedcontainers.log"
       },
       {
@@ -394,7 +394,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.16,
         "log": "data/logs/lean-textdistance.log"
       },
       {
@@ -403,7 +403,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 8,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-textwrap.log"
       },
       {
@@ -412,7 +412,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 9,
-        "seconds": 0.15,
+        "seconds": 0.17,
         "log": "data/logs/lean-toposort.log"
       },
       {
@@ -421,7 +421,7 @@
         "sorry_count": 20,
         "status": "passed",
         "jobs": 28,
-        "seconds": 0.15,
+        "seconds": 0.19,
         "log": "data/logs/lean-verdict.log"
       },
       {
@@ -430,7 +430,7 @@
         "sorry_count": 0,
         "status": "passed",
         "jobs": 46,
-        "seconds": 0.15,
+        "seconds": 0.19,
         "log": "data/logs/lean-vest.log"
       }
     ]
@@ -440,19 +440,19 @@
       "name": "cargo-verus",
       "command": "$VERUS_RELEASE/cargo-verus --help",
       "exit_code": 0,
-      "seconds": 0.0,
+      "seconds": 0.01,
       "log": "data/logs/cli-cargo-verus.log"
     },
     {
       "name": "skydiscover",
       "command": "uv run skydiscover --help",
       "exit_code": 0,
-      "seconds": 0.06,
+      "seconds": 0.2,
       "log": "data/logs/cli-skydiscover.log"
     }
   ],
   "browser": {
-    "generated_at": "2026-11-22T09:38:58+00:00",
+    "generated_at": "2026-11-29T18:18:13+00:00",
     "generator": "browser/scripts/ratchet.py",
     "crates": [
       {
@@ -471,7 +471,7 @@
           "proof": 15,
           "spec": 13
         },
-        "verify_seconds": 1.71,
+        "verify_seconds": 3.14,
         "trusted": {
           "assume": 0,
           "admit": 0,
@@ -489,9 +489,9 @@
         "tests_exit": 0,
         "tests_passed": 15,
         "tests_failed": 0,
-        "test_seconds": 1.86,
+        "test_seconds": 2.25,
         "log": "data/logs/browser-vurl.log",
-        "log_sha256": "957752507d63952f54693330bb4d08c2417c9e7af87fb3e24305cc3035ec12aa",
+        "log_sha256": "a5649e3f60437a01df287cf8d8bd2fb6597b8d0a263d3168e01994f4f598808c",
         "proof_source": "data/examples/browser-vurl-ipv6.rs"
       },
       {
@@ -510,7 +510,7 @@
           "proof": 62,
           "spec": 24
         },
-        "verify_seconds": 3.98,
+        "verify_seconds": 7.3,
         "trusted": {
           "assume": 0,
           "admit": 0,
@@ -528,9 +528,9 @@
         "tests_exit": 0,
         "tests_passed": 4,
         "tests_failed": 0,
-        "test_seconds": 1.31,
+        "test_seconds": 1.9,
         "log": "data/logs/browser-vjs_spec.log",
-        "log_sha256": "d44518750bba47d872fc36466b5c78a7eff761beb9f43dd41c1160991749c9fd",
+        "log_sha256": "c308af929f1eb0ca5884812904475398806b9e7d8ef6dbff2e1a88e982872b75",
         "proof_source": "data/examples/browser-vjs_spec-generated.rs"
       },
       {
@@ -549,7 +549,7 @@
           "proof": 86,
           "spec": 35
         },
-        "verify_seconds": 8.79,
+        "verify_seconds": 14.56,
         "trusted": {
           "assume": 0,
           "admit": 0,
@@ -567,9 +567,9 @@
         "tests_exit": 0,
         "tests_passed": 8,
         "tests_failed": 0,
-        "test_seconds": 1.71,
+        "test_seconds": 2.1,
         "log": "data/logs/browser-vjs_types.log",
-        "log_sha256": "b43bff551b08ea107d44292b3cfc35dcbe8b1d8427de227ced361b491de82aee",
+        "log_sha256": "c5e624025f4ff1015f9285638c01a5af45489ae2da09efa5408ca2e1c02eb405",
         "proof_source": "data/examples/browser-vjs_types-ops.rs"
       },
       {
@@ -588,7 +588,7 @@
           "proof": 77,
           "spec": 40
         },
-        "verify_seconds": 4.93,
+        "verify_seconds": 10.22,
         "trusted": {
           "assume": 0,
           "admit": 0,
@@ -606,9 +606,9 @@
         "tests_exit": 0,
         "tests_passed": 10,
         "tests_failed": 0,
-        "test_seconds": 1.31,
+        "test_seconds": 1.85,
         "log": "data/logs/browser-vjs_object.log",
-        "log_sha256": "612cfd6fae3a83f460be1c8a354f85dd06e508aebe02752b48b9b41769a29202",
+        "log_sha256": "6000cd8688d65bdf1989a8f835f06493ab82f40c01a4d4432a1adc8f43396645",
         "proof_source": "data/examples/browser-vjs_object-invariants_proof.rs"
       },
       {
@@ -627,7 +627,7 @@
           "proof": 40,
           "spec": 46
         },
-        "verify_seconds": 14.56,
+        "verify_seconds": 39.08,
         "trusted": {
           "assume": 0,
           "admit": 0,
@@ -645,9 +645,9 @@
         "tests_exit": 0,
         "tests_passed": 5,
         "tests_failed": 0,
-        "test_seconds": 1.49,
+        "test_seconds": 2.32,
         "log": "data/logs/browser-vjs_syntax.log",
-        "log_sha256": "f248e447f048bc7022c0acf5ed1d48c428a3e2eb6772364fc9249ce41cd8fecd",
+        "log_sha256": "5537055bb93cd314dac4cff55c831ae38a25ec13c443df92e4ef2299a7322c61",
         "proof_source": "data/examples/browser-vjs_syntax-token.rs"
       },
       {
@@ -666,7 +666,7 @@
           "proof": 100,
           "spec": 185
         },
-        "verify_seconds": 52.0,
+        "verify_seconds": 105.23,
         "trusted": {
           "assume": 0,
           "admit": 0,
@@ -684,9 +684,9 @@
         "tests_exit": 0,
         "tests_passed": 7,
         "tests_failed": 0,
-        "test_seconds": 9.58,
+        "test_seconds": 12.44,
         "log": "data/logs/browser-vjs.log",
-        "log_sha256": "7bf20ea3a65bafadc89410d6fc83c9b76a7995623676911fb1c5e4d04a9c479c",
+        "log_sha256": "a046a609c12f200cab69c969245ab677db726fa05cfe9463f69dcca9822f06c8",
         "proof_source": "data/examples/browser-vjs-env.rs"
       },
       {
@@ -705,7 +705,7 @@
           "proof": 79,
           "spec": 62
         },
-        "verify_seconds": 11.34,
+        "verify_seconds": 16.91,
         "trusted": {
           "assume": 0,
           "admit": 0,
@@ -723,9 +723,9 @@
         "tests_exit": 0,
         "tests_passed": 13,
         "tests_failed": 0,
-        "test_seconds": 1.55,
+        "test_seconds": 1.99,
         "log": "data/logs/browser-vjs_webidl.log",
-        "log_sha256": "c16a6e8694e8a446e48d52e58df7e9c31a853fb75f21224aebccc08e5af7f714",
+        "log_sha256": "6021daff078ffaded1eb59a57534ebb93c9a0141fe50475428d5e3877a70f659",
         "proof_source": "data/examples/browser-vjs_webidl-dispatch.rs"
       },
       {
@@ -744,7 +744,7 @@
           "proof": 91,
           "spec": 53
         },
-        "verify_seconds": 4.28,
+        "verify_seconds": 7.18,
         "trusted": {
           "assume": 0,
           "admit": 0,
@@ -762,9 +762,9 @@
         "tests_exit": 0,
         "tests_passed": 7,
         "tests_failed": 0,
-        "test_seconds": 1.28,
+        "test_seconds": 1.63,
         "log": "data/logs/browser-vjs_builtins.log",
-        "log_sha256": "4ed45ecb914bab2ad9d956467ec58f8562a5687c3f4d209191c99118c7bcb802",
+        "log_sha256": "3f9bcec3ce85f31407939a3ce05f738d5ff020eece15079db38a19e9d629f69d",
         "proof_source": "data/examples/browser-vjs_builtins-json.rs"
       },
       {
@@ -783,7 +783,7 @@
           "proof": 27,
           "spec": 11
         },
-        "verify_seconds": 3.45,
+        "verify_seconds": 5.54,
         "trusted": {
           "assume": 0,
           "admit": 0,
@@ -801,9 +801,9 @@
         "tests_exit": 0,
         "tests_passed": 6,
         "tests_failed": 0,
-        "test_seconds": 1.19,
+        "test_seconds": 1.57,
         "log": "data/logs/browser-vjs_gc.log",
-        "log_sha256": "9f33507d91118f7a4faed87287640b6ca2d5794e8001fde9bf35f3d4794ba813",
+        "log_sha256": "cff4ace4f083f417b9bcaea977cdc7ef327ee5f7026322f1d3981c7fb58584cf",
         "proof_source": "data/examples/browser-vjs_gc-gc.rs"
       },
       {
@@ -822,7 +822,7 @@
           "proof": 48,
           "spec": 24
         },
-        "verify_seconds": 14.52,
+        "verify_seconds": 42.69,
         "trusted": {
           "assume": 0,
           "admit": 0,
@@ -840,9 +840,9 @@
         "tests_exit": 0,
         "tests_passed": 2,
         "tests_failed": 0,
-        "test_seconds": 1.75,
+        "test_seconds": 2.9,
         "log": "data/logs/browser-vjs_vm.log",
-        "log_sha256": "4a24ad977d48596948bef64f3190543bfcf0ba3c9c2a96ef94f1487ff40d632e",
+        "log_sha256": "933d0f84ce2f4821e1d8ac271a4ee56ed2abf12c2d2653d02b8e7098cf4585a7",
         "proof_source": "data/examples/browser-vjs_vm-compiler_proof.rs"
       },
       {
@@ -861,7 +861,7 @@
           "proof": 19,
           "spec": 10
         },
-        "verify_seconds": 2.68,
+        "verify_seconds": 6.01,
         "trusted": {
           "assume": 0,
           "admit": 0,
@@ -879,23 +879,62 @@
         "tests_exit": 0,
         "tests_passed": 3,
         "tests_failed": 0,
-        "test_seconds": 1.95,
+        "test_seconds": 4.14,
         "log": "data/logs/browser-vwasm.log",
-        "log_sha256": "494afca56de068166c6287384e89473107133e1674548d16ecd9938867aff9af",
+        "log_sha256": "bc92bbe6cafa4429f67c0166941def9c144ddf2aec55f2d8eb953ce33baf2b58",
         "proof_source": "data/examples/browser-vwasm-binary.rs"
+      },
+      {
+        "name": "vwebauthn",
+        "path": "browser/vwebauthn",
+        "step": "Phase 1b",
+        "scope": "W3C WebAuthn L3 RP ID origin policy, clientDataJSON, CBOR/COSE & ceremonies",
+        "theorem": "RP ID suffix/eTLD isolation, BS==>BE, UV enforcement & signCount clone detection",
+        "verify_exit": 0,
+        "exit_code": 0,
+        "verified": 156,
+        "errors": 0,
+        "no_cheating": true,
+        "functions_by_mode": {
+          "exec": 66,
+          "proof": 33,
+          "spec": 22
+        },
+        "verify_seconds": 8.72,
+        "trusted": {
+          "assume": 0,
+          "admit": 0,
+          "external_body": 0,
+          "external": 0,
+          "external_spec": 0,
+          "assume_specification": 0,
+          "axiom": 0,
+          "unproved_termination": 0,
+          "hidden_from_verus": 0,
+          "unsafe": 0
+        },
+        "vacuous_requires": 0,
+        "source_lines": 4700,
+        "tests_exit": 0,
+        "tests_passed": 5,
+        "tests_failed": 0,
+        "test_seconds": 1.54,
+        "log": "data/logs/browser-vwebauthn.log",
+        "log_sha256": "6ca8a855ef2a7e96bda93808232251b9aef3d3753198c8b5c4755fecfed74734",
+        "proof_source": "data/examples/browser-vwebauthn-ceremony.rs"
       }
     ],
     "verus": "0.2026.11.19.0dab219",
     "esmeta_specgen": {
       "self_test_exit": 0,
       "check_exit": 0,
-      "seconds": 0.12,
+      "seconds": 0.22,
       "log": "data/logs/browser-esmeta-specgen.log"
     },
     "verus_commit": "0dab219272ac2353320bd177ebb3929453b90a9e",
     "totals": {
-      "crates": 11,
-      "verified": 4102,
+      "crates": 12,
+      "verified": 4258,
       "errors": 0,
       "trusted": {
         "assume": 0,
@@ -910,16 +949,16 @@
         "unsafe": 0
       },
       "functions_by_mode": {
-        "exec": 1760,
-        "proof": 644,
-        "spec": 503
+        "exec": 1826,
+        "proof": 677,
+        "spec": 525
       },
       "vacuous_requires": 0,
-      "source_lines": 121040,
-      "tests_passed": 80,
+      "source_lines": 125740,
+      "tests_passed": 85,
       "tests_failed": 0,
-      "verify_seconds": 122.24,
-      "test_seconds": 24.98
+      "verify_seconds": 266.58,
+      "test_seconds": 36.63
     },
     "j_steps": [
       {
@@ -931,7 +970,7 @@
         "errors": 0,
         "trusted": 0,
         "tests_passed": 4,
-        "verify_seconds": 3.98,
+        "verify_seconds": 7.3,
         "crate": "vjs_spec",
         "test262_passed": 191,
         "test262_total": 191
@@ -945,7 +984,7 @@
         "errors": 0,
         "trusted": 0,
         "tests_passed": 8,
-        "verify_seconds": 8.79,
+        "verify_seconds": 14.56,
         "crate": "vjs_types",
         "test262_passed": 165,
         "test262_total": 165
@@ -959,7 +998,7 @@
         "errors": 0,
         "trusted": 0,
         "tests_passed": 10,
-        "verify_seconds": 4.93,
+        "verify_seconds": 10.22,
         "crate": "vjs_object",
         "test262_passed": 100,
         "test262_total": 100
@@ -973,7 +1012,7 @@
         "errors": 0,
         "trusted": 0,
         "tests_passed": 5,
-        "verify_seconds": 14.56,
+        "verify_seconds": 39.08,
         "crate": "vjs_syntax",
         "test262_passed": 180,
         "test262_total": 180
@@ -987,7 +1026,7 @@
         "errors": 0,
         "trusted": 0,
         "tests_passed": 7,
-        "verify_seconds": 52.0,
+        "verify_seconds": 105.23,
         "crate": "vjs",
         "test262_passed": 130,
         "test262_total": 130
@@ -1001,7 +1040,7 @@
         "errors": 0,
         "trusted": 0,
         "tests_passed": 13,
-        "verify_seconds": 11.34,
+        "verify_seconds": 16.91,
         "crate": "vjs_webidl",
         "test262_passed": 153,
         "test262_total": 153
@@ -1015,7 +1054,7 @@
         "errors": 0,
         "trusted": 0,
         "tests_passed": 7,
-        "verify_seconds": 4.28,
+        "verify_seconds": 7.18,
         "crate": "vjs_builtins",
         "test262_passed": 131,
         "test262_total": 131
@@ -1029,7 +1068,7 @@
         "errors": 0,
         "trusted": 0,
         "tests_passed": 6,
-        "verify_seconds": 3.45,
+        "verify_seconds": 5.54,
         "crate": "vjs_gc",
         "test262_passed": 51,
         "test262_total": 51
@@ -1043,7 +1082,7 @@
         "errors": 0,
         "trusted": 0,
         "tests_passed": 5,
-        "verify_seconds": 17.2,
+        "verify_seconds": 48.7,
         "crates": [
           "vjs_vm",
           "vwasm"
@@ -1393,59 +1432,67 @@
         "failed": 0,
         "unsupported": 54,
         "differential_cases": null
+      },
+      {
+        "suite": "w3c/webauthn + NIST SHA-256 + RFC 8949 CBOR/COSE (4 security suites)",
+        "crate": "vwebauthn",
+        "step": "Phase 1b",
+        "passed": 72,
+        "total": 72,
+        "differential_cases": 1223
       }
     ],
     "vm_benchmarks": [
       {
         "name": "fib(28)",
         "iterations": 3,
-        "ast_ms": 114.13,
-        "bytecode_ms": 57.848,
-        "speedup": 1.97,
+        "ast_ms": 154.922,
+        "bytecode_ms": 99.2,
+        "speedup": 1.56,
         "result_verified_equal": true
       },
       {
         "name": "sieve(8192)",
         "iterations": 40,
-        "ast_ms": 22.265,
-        "bytecode_ms": 12.12,
-        "speedup": 1.84,
+        "ast_ms": 35.457,
+        "bytecode_ms": 24.973,
+        "speedup": 1.42,
         "result_verified_equal": true
       },
       {
         "name": "tak(18, 12, 6)",
         "iterations": 10,
-        "ast_ms": 43.742,
-        "bytecode_ms": 14.334,
-        "speedup": 3.05,
+        "ast_ms": 58.745,
+        "bytecode_ms": 23.239,
+        "speedup": 2.53,
         "result_verified_equal": true
       },
       {
         "name": "gcd_sum(5000)",
         "iterations": 20,
-        "ast_ms": 34.34,
-        "bytecode_ms": 20.095,
-        "speedup": 1.71,
+        "ast_ms": 47.821,
+        "bytecode_ms": 45.016,
+        "speedup": 1.06,
         "result_verified_equal": true
       },
       {
         "name": "collatz_max(2000)",
         "iterations": 15,
-        "ast_ms": 70.141,
-        "bytecode_ms": 42.508,
-        "speedup": 1.65,
+        "ast_ms": 101.537,
+        "bytecode_ms": 66.618,
+        "speedup": 1.52,
         "result_verified_equal": true
       },
       {
         "name": "bubble_sort(256)",
         "iterations": 20,
-        "ast_ms": 35.422,
-        "bytecode_ms": 24.155,
-        "speedup": 1.47,
+        "ast_ms": 52.179,
+        "bytecode_ms": 35.162,
+        "speedup": 1.48,
         "result_verified_equal": true
       }
     ],
-    "vm_benchmarks_geomean_speedup": 1.89,
+    "vm_benchmarks_geomean_speedup": 1.54,
     "proof_showcase": [
       {
         "label": "vurl \u00b7 ipv6.rs",
@@ -1455,7 +1502,7 @@
         "source": "data/examples/browser-vurl-ipv6.rs",
         "verified": 65,
         "errors": 0,
-        "seconds": 1.71,
+        "seconds": 3.14,
         "log": "data/logs/browser-vurl.log",
         "exit_code": 0
       },
@@ -1467,7 +1514,7 @@
         "source": "data/examples/browser-vjs_spec-generated.rs",
         "verified": 271,
         "errors": 0,
-        "seconds": 3.98,
+        "seconds": 7.3,
         "log": "data/logs/browser-vjs_spec.log",
         "exit_code": 0
       },
@@ -1479,7 +1526,7 @@
         "source": "data/examples/browser-vjs_types-ops.rs",
         "verified": 504,
         "errors": 0,
-        "seconds": 8.79,
+        "seconds": 14.56,
         "log": "data/logs/browser-vjs_types.log",
         "exit_code": 0
       },
@@ -1491,7 +1538,7 @@
         "source": "data/examples/browser-vjs_object-invariants_proof.rs",
         "verified": 371,
         "errors": 0,
-        "seconds": 4.93,
+        "seconds": 10.22,
         "log": "data/logs/browser-vjs_object.log",
         "exit_code": 0
       },
@@ -1503,7 +1550,7 @@
         "source": "data/examples/browser-vjs_syntax-token.rs",
         "verified": 364,
         "errors": 0,
-        "seconds": 14.56,
+        "seconds": 39.08,
         "log": "data/logs/browser-vjs_syntax.log",
         "exit_code": 0
       },
@@ -1515,7 +1562,7 @@
         "source": "data/examples/browser-vjs-env.rs",
         "verified": 1179,
         "errors": 0,
-        "seconds": 52.0,
+        "seconds": 105.23,
         "log": "data/logs/browser-vjs.log",
         "exit_code": 0
       },
@@ -1527,7 +1574,7 @@
         "source": "data/examples/browser-vjs_webidl-dispatch.rs",
         "verified": 463,
         "errors": 0,
-        "seconds": 11.34,
+        "seconds": 16.91,
         "log": "data/logs/browser-vjs_webidl.log",
         "exit_code": 0
       },
@@ -1539,7 +1586,7 @@
         "source": "data/examples/browser-vjs_builtins-json.rs",
         "verified": 355,
         "errors": 0,
-        "seconds": 4.28,
+        "seconds": 7.18,
         "log": "data/logs/browser-vjs_builtins.log",
         "exit_code": 0
       },
@@ -1551,7 +1598,7 @@
         "source": "data/examples/browser-vjs_gc-gc.rs",
         "verified": 233,
         "errors": 0,
-        "seconds": 3.45,
+        "seconds": 5.54,
         "log": "data/logs/browser-vjs_gc.log",
         "exit_code": 0
       },
@@ -1563,7 +1610,7 @@
         "source": "data/examples/browser-vjs_vm-compiler_proof.rs",
         "verified": 116,
         "errors": 0,
-        "seconds": 14.52,
+        "seconds": 42.69,
         "log": "data/logs/browser-vjs_vm.log",
         "exit_code": 0
       },
@@ -1575,21 +1622,34 @@
         "source": "data/examples/browser-vwasm-binary.rs",
         "verified": 181,
         "errors": 0,
-        "seconds": 2.68,
+        "seconds": 6.01,
         "log": "data/logs/browser-vwasm.log",
+        "exit_code": 0
+      },
+      {
+        "label": "Phase 1b \u00b7 vwebauthn/ceremony.rs",
+        "crate": "vwebauthn",
+        "step": "Phase 1b",
+        "file": "browser/vwebauthn/src/ceremony.rs",
+        "source": "data/examples/browser-vwebauthn-ceremony.rs",
+        "verified": 156,
+        "errors": 0,
+        "seconds": 8.72,
+        "log": "data/logs/browser-vwebauthn.log",
         "exit_code": 0
       }
     ],
-    "inputs_sha256": "88f9938fb8293e119b00914b336130b6458b5c52053789fe19ef3cb2988f8521",
+    "inputs_sha256": "1e1b13872816cf31d198922a28e4d70875ed88fd8a0d803baef782e09fe3c832",
     "spec_pins": [
       "WebAssembly/spec@977f97014c962f7bd1291fcc6d28b41a924882bf",
       "tc39/ecma262@74c33d406ec1763ca9ee5ad9165571661649d6e6",
       "tc39/test262@2a1ade303f72d3de80565c921d685222405c32ce",
+      "w3c/webauthn@e6a871b23fb5ed6fdbf7cb0e6cb64db15c2b9e38",
       "web-platform-tests/wpt@e8ca145562683547fb32faa7cfa9feb4cc99054b",
       "whatwg/url@4f461b81a748443b235840599cea6290df40329a",
       "whatwg/webidl@54a5f2de6a34e27a517a49370bc07d8943b0be11"
     ],
     "log": "data/logs/browser-ratchet.log"
   },
-  "duration_seconds": 167.9
+  "duration_seconds": 337.8
 }

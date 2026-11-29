@@ -11,11 +11,12 @@
       "vjs-types",
       "vjs-vm",
       "vjs-webidl",
-      "vwasm"
+      "vwasm",
+      "vwebauthn"
     ],
-    "files_scanned": 63,
+    "files_scanned": 70,
     "forbidden_imports_found": 0,
-    "lines_scanned": 121040,
+    "lines_scanned": 125740,
     "trusted_markers": {
       "admit": 0,
       "assume": 0,

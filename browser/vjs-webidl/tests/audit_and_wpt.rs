@@ -2279,7 +2279,8 @@ fn run_ambient_authority_audit(browser_root: &Path) -> AuditSummary {
 
     for crate_dir in &crate_dirs {
         let dir_name = crate_dir.file_name().unwrap().to_str().unwrap().to_string();
-        let is_vjs_or_sandbox = dir_name.starts_with("vjs") || dir_name == "vwasm";
+        let is_vjs_or_sandbox =
+            dir_name.starts_with("vjs") || dir_name == "vwasm" || dir_name == "vwebauthn";
         let mut rs_files = Vec::new();
         collect_non_test_rs_files(crate_dir, &mut rs_files);
         crates_scanned.push(dir_name.clone());
